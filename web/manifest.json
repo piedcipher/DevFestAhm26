@@ -1,11 +1,11 @@
 {
-    "name": "devfestahm26",
-    "short_name": "devfestahm26",
+    "name": "DevFestAhm26",
+    "short_name": "DevFestAhm26",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
     "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "description": "Unofficial schedule and speakers guide for DevFest Ahmedabad 2026.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [

@@ -1,17 +1,78 @@
-# devfestahm26
+# DevFest Ahmedabad 2026
 
-A new Flutter project.
+An unofficial Flutter app made for convenient offline access to DevFest
+Ahmedabad 2026 sessions and speakers. Data is bundled from
+https://devfest26.gdgahmedabad.com/ and may change; check the official site for
+the latest details.
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
+- **Schedule**: chronological agenda with session times, speakers, tracks,
+  and rooms.
+- **Speakers**: searchable directory with bio, company, location, and linked
+  session(s) for every speaker.
+- Search and track filtering (Mobile, Web / Cloud, Non-Tech / Startup,
+  Workshop, or keynotes and breaks) shared across both sections.
+- Room filtering in the schedule, combined with search and track filters.
+- Location filtering in the speaker directory, combined with search and track filters.
+- Speaker cards and details highlight listed Google Developer Experts.
+- Bottom navigation to switch between Schedule and Speakers.
+- Minimal layout with a title and pinned theme control above the search fields.
+- The data-source link opens the official website in a browser.
+- Light and dark glass-inspired themes with soft depth, a high-contrast fallback,
+  and a saved System/Light/Dark cycle button.
+- Floating header and bottom navigation use
+  [`liquid_glass_renderer`](https://pub.dev/packages/liquid_glass_renderer)
+  (prerelease). Full refraction needs Impeller with Flutter GPU, enabled on
+  Android in `AndroidManifest.xml`; elsewhere it falls back to frosted glass.
 
-A few resources to get you started if this is your first Flutter project:
+## Project structure
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+```text
+lib/
+  app/
+    domain/track.dart            Shared track taxonomy used by both sections
+    app_theme.dart               Light/dark ThemeData + shared AppColors tokens
+    root_shell.dart              Bottom navigation shell
+    devfest_app.dart             MaterialApp + theme
+  features/schedule/
+    data/                       Bundled agenda
+    domain/                     Schedule event model
+    presentation/               Schedule screen and event card
+  features/speakers/
+    data/                       Bundled speaker directory and photo paths
+    domain/                     Speaker and session model
+    presentation/               Speakers screen, speaker card, and detail sheet
+  main.dart                     App entry point
+test/
+  widget_test.dart              Navigation, schedule, and speaker tests
+                                 (search, filter, detail sheet, accessibility)
+```
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Speaker photos are bundled under `assets/speakers/`.
+
+## Run and validate
+
+```sh
+flutter pub get
+flutter run
+flutter analyze
+flutter test
+flutter build apk
+```
+
+## Web (WASM) and GitHub Pages
+
+```sh
+flutter build web --wasm
+dart run peanut --wasm --extra-args "--base-href=/DevFestAhm26/"
+```
+
+The first command builds into `build/web`. [`peanut`](https://pub.dev/packages/peanut)
+builds the same bundle and commits it to the local `gh-pages` branch; push that
+branch to publish it. Add `--dry-run` to check the setup without committing.
+
+The agenda and speaker directory are based on the DevFest Ahmedabad 2026
+[schedule](https://devfest26.gdgahmedabad.com/schedule) and
+[speakers](https://devfest26.gdgahmedabad.com/speakers) pages. Speaker photos
+are bundled with the app, with initials used when a photo is unavailable.
