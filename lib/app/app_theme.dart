@@ -1,3 +1,4 @@
+import 'package:google_fonts/google_fonts.dart';
 import 'package:material_ui/material_ui.dart';
 
 import 'package:devfestahm26/app/domain/track.dart';
@@ -147,6 +148,7 @@ abstract final class AppTheme {
           surface: colors.surface,
           onSurface: colors.textPrimary,
         );
+    final textTheme = GoogleFonts.spaceGroteskTextTheme();
 
     return ThemeData(
       useMaterial3: true,
@@ -198,19 +200,22 @@ abstract final class AppTheme {
           ),
         ),
       ),
-      textTheme: TextTheme(
-        headlineMedium: TextStyle(
+      textTheme: textTheme.copyWith(
+        headlineMedium: textTheme.headlineMedium?.copyWith(
           color: colors.textPrimary,
           fontWeight: FontWeight.w800,
           height: 1.1,
           letterSpacing: -1,
         ),
-        titleLarge: TextStyle(
+        titleLarge: textTheme.titleLarge?.copyWith(
           color: colors.textPrimary,
           fontWeight: FontWeight.w800,
           letterSpacing: -0.4,
         ),
-        bodyMedium: TextStyle(color: colors.textSecondary, height: 1.4),
+        bodyMedium: textTheme.bodyMedium?.copyWith(
+          color: colors.textSecondary,
+          height: 1.4,
+        ),
       ),
       inputDecorationTheme: InputDecorationTheme(
         filled: true,
