@@ -73,25 +73,22 @@ class _RootShellState extends State<RootShell>
     ),
   ];
 
-  Future<void> _openDataSource(BuildContext context) async {
+  Future<void> _openWebsite(BuildContext context, Uri uri) async {
     try {
-      final opened = await launchUrl(
-        Uri.https('devfest26.gdgahmedabad.com', '/'),
-        mode: LaunchMode.externalApplication,
-      );
-      if (!opened && context.mounted) _showLaunchError(context);
+      final opened = await launchUrl(uri, mode: LaunchMode.externalApplication);
+      if (!opened && context.mounted) _showLaunchError(context, uri);
     } on PlatformException catch (error) {
-      debugPrint('Could not open data source: $error');
-      if (context.mounted) _showLaunchError(context);
+      debugPrint('Could not open $uri: $error');
+      if (context.mounted) _showLaunchError(context, uri);
     }
   }
 
-  void _showLaunchError(BuildContext context) {
+  void _showLaunchError(BuildContext context, Uri uri) {
     showDialog<void>(
       context: context,
       builder: (dialogContext) => AlertDialog(
         title: const Text('Could not open website'),
-        content: const SelectableText('https://devfest26.gdgahmedabad.com/'),
+        content: SelectableText(uri.toString()),
         actions: [
           TextButton(
             onPressed: () => Navigator.of(dialogContext).pop(),
@@ -275,14 +272,39 @@ class _RootShellState extends State<RootShell>
                                     const SizedBox(height: 12),
                                     const Text('Data source:'),
                                     TextButton(
-                                      onPressed: () =>
-                                          _openDataSource(dialogContext),
+                                      onPressed: () => _openWebsite(
+                                        dialogContext,
+                                        Uri.https(
+                                          'devfest26.gdgahmedabad.com',
+                                          '/',
+                                        ),
+                                      ),
                                       child: const Text(
                                         'https://devfest26.gdgahmedabad.com/',
                                         style: TextStyle(
                                           decoration: TextDecoration.underline,
                                         ),
                                       ),
+                                    ),
+                                    Wrap(
+                                      crossAxisAlignment:
+                                          WrapCrossAlignment.center,
+                                      children: [
+                                        const Text('Made with ❤️ by '),
+                                        TextButton(
+                                          onPressed: () => _openWebsite(
+                                            dialogContext,
+                                            Uri.https('tirth.today', '/'),
+                                          ),
+                                          child: const Text(
+                                            'https://tirth.today',
+                                            style: TextStyle(
+                                              decoration:
+                                                  TextDecoration.underline,
+                                            ),
+                                          ),
+                                        ),
+                                      ],
                                     ),
                                   ],
                                 ),

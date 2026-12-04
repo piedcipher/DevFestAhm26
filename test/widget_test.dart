@@ -38,7 +38,7 @@ void main() {
     );
   });
 
-  testWidgets('source link opens the official site externally', (tester) async {
+  testWidgets('about links open external websites', (tester) async {
     const channel = MethodChannel('plugins.flutter.io/url_launcher');
     MethodCall? launchCall;
     final messenger =
@@ -66,6 +66,10 @@ void main() {
     expect(launchCall?.arguments, containsPair('useWebView', false));
     expect(launchCall?.arguments, containsPair('useSafariVC', false));
     expect(find.text('Could not open website'), findsNothing);
+
+    await tester.tap(find.text('https://tirth.today'));
+    await tester.pumpAndSettle();
+    expect(launchCall?.arguments, containsPair('url', 'https://tirth.today/'));
   });
 
   testWidgets('failed source launch shows a copyable URL', (tester) async {
@@ -116,6 +120,8 @@ void main() {
       findsOneWidget,
     );
     expect(find.text('https://devfest26.gdgahmedabad.com/'), findsOneWidget);
+    expect(find.text('Made with ❤️ by '), findsOneWidget);
+    expect(find.text('https://tirth.today'), findsOneWidget);
     await tester.tap(find.text('Close'));
     await tester.pumpAndSettle();
     expect(find.text('https://devfest26.gdgahmedabad.com/'), findsNothing);
