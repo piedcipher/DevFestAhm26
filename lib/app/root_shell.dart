@@ -210,7 +210,12 @@ class _RootShellState extends State<RootShell>
                             maxLines: 1,
                             overflow: TextOverflow.ellipsis,
                             style: Theme.of(context).textTheme.titleSmall
-                                ?.copyWith(fontWeight: FontWeight.w800),
+                                ?.copyWith(
+                                  fontWeight: FontWeight.w800,
+                                  color: brightness == Brightness.dark
+                                      ? Colors.white
+                                      : null,
+                                ),
                           ),
                           Text(
                             'Unofficial app',
@@ -297,7 +302,7 @@ class _RootShellState extends State<RootShell>
                                             Uri.https('tirth.today', '/'),
                                           ),
                                           child: const Text(
-                                            'https://tirth.today',
+                                            'tirth.today',
                                             style: TextStyle(
                                               decoration:
                                                   TextDecoration.underline,
