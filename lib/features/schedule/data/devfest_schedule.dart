@@ -33,7 +33,7 @@ const devfestSchedule = <ScheduleEvent>[
   ),
   ScheduleEvent(
     id: 'startup-ravi',
-    title: 'Build with AI - Non-Tech / Startup',
+    title: 'From Startup to Scaleup: Your Next Employee Might Be an AI Agent',
     startMinute: 11 * 60 + 15,
     endMinute: 12 * 60,
     kind: ScheduleEventKind.session,
@@ -43,7 +43,7 @@ const devfestSchedule = <ScheduleEvent>[
   ),
   ScheduleEvent(
     id: 'mobile-kartikey',
-    title: 'Build with AI - Mobile',
+    title: 'On-Device Inference on Android using Qualcomm NPU Acceleration with LiteRT/LM',
     startMinute: 11 * 60 + 15,
     endMinute: 12 * 60,
     kind: ScheduleEventKind.session,
@@ -53,7 +53,7 @@ const devfestSchedule = <ScheduleEvent>[
   ),
   ScheduleEvent(
     id: 'workshop-harish',
-    title: 'Build with AI - Workshop',
+    title: 'Build an Agent You Can Trust: Hands-On Harness, Traces and Evals',
     startMinute: 11 * 60 + 15,
     endMinute: 12 * 60 + 45,
     kind: ScheduleEventKind.workshop,
@@ -63,7 +63,7 @@ const devfestSchedule = <ScheduleEvent>[
   ),
   ScheduleEvent(
     id: 'web-aarti-aditya',
-    title: 'Build with AI - Web / Cloud',
+    title: 'Zero Tokens, Zero Latency: Running Gemini Nano Directly in the Browser',
     startMinute: 11 * 60 + 15,
     endMinute: 12 * 60,
     kind: ScheduleEventKind.session,
@@ -73,7 +73,7 @@ const devfestSchedule = <ScheduleEvent>[
   ),
   ScheduleEvent(
     id: 'mobile-belal',
-    title: 'Build with AI - Mobile',
+    title: 'Building AI-Powered Android Apps with Gemma and RAG',
     startMinute: 12 * 60,
     endMinute: 12 * 60 + 45,
     kind: ScheduleEventKind.session,
@@ -83,7 +83,7 @@ const devfestSchedule = <ScheduleEvent>[
   ),
   ScheduleEvent(
     id: 'web-raza',
-    title: 'Build with AI - Web / Cloud',
+    title: 'AI Transformation in the Real World',
     startMinute: 12 * 60,
     endMinute: 12 * 60 + 45,
     kind: ScheduleEventKind.session,
@@ -93,7 +93,7 @@ const devfestSchedule = <ScheduleEvent>[
   ),
   ScheduleEvent(
     id: 'startup-pratik',
-    title: 'Build with AI - Non-Tech / Startup',
+    title: 'Scale: It Worked for 100 Users. What Broke at 100,000?',
     startMinute: 12 * 60,
     endMinute: 12 * 60 + 45,
     kind: ScheduleEventKind.session,
@@ -110,7 +110,7 @@ const devfestSchedule = <ScheduleEvent>[
   ),
   ScheduleEvent(
     id: 'web-deep',
-    title: 'Build with AI - Web / Cloud',
+    title: 'From Customer Problem to Production: The Rise of Forward Deployed Engineers',
     startMinute: 14 * 60 + 30,
     endMinute: 15 * 60 + 15,
     kind: ScheduleEventKind.session,
@@ -120,7 +120,7 @@ const devfestSchedule = <ScheduleEvent>[
   ),
   ScheduleEvent(
     id: 'startup-raunak',
-    title: 'Build with AI - Non-Tech / Startup',
+    title: 'Prototype the Fun Before You Build the Game',
     startMinute: 14 * 60 + 30,
     endMinute: 15 * 60 + 15,
     kind: ScheduleEventKind.session,
@@ -130,7 +130,7 @@ const devfestSchedule = <ScheduleEvent>[
   ),
   ScheduleEvent(
     id: 'mobile-vivek',
-    title: 'Build with AI - Mobile',
+    title: 'Your AI Wrote the Flutter Code. What Checks It?',
     startMinute: 14 * 60 + 30,
     endMinute: 15 * 60 + 15,
     kind: ScheduleEventKind.session,
@@ -140,7 +140,7 @@ const devfestSchedule = <ScheduleEvent>[
   ),
   ScheduleEvent(
     id: 'workshop-vrijraj',
-    title: 'Build with AI - Workshop',
+    title: 'Building Production-Ready Multi-Agent Systems for the Web with Google ADK',
     startMinute: 14 * 60 + 30,
     endMinute: 16 * 60,
     kind: ScheduleEventKind.workshop,
@@ -150,7 +150,7 @@ const devfestSchedule = <ScheduleEvent>[
   ),
   ScheduleEvent(
     id: 'web-saurabh',
-    title: 'Build with AI - Web / Cloud',
+    title: 'Building the Agentic Data Cloud: Architecting Enterprise Data for Autonomous AI Agents',
     startMinute: 15 * 60 + 30,
     endMinute: 16 * 60 + 15,
     kind: ScheduleEventKind.session,
@@ -160,7 +160,7 @@ const devfestSchedule = <ScheduleEvent>[
   ),
   ScheduleEvent(
     id: 'startup-ashish',
-    title: 'Build with AI - Non-Tech / Startup',
+    title: 'From Palace Buffets to Pocket Agents: How a Non-Coder Fired SaaS and Built a ₹10 Cr+ AI Sales Engine',
     startMinute: 15 * 60 + 30,
     endMinute: 16 * 60 + 15,
     kind: ScheduleEventKind.session,
@@ -170,7 +170,7 @@ const devfestSchedule = <ScheduleEvent>[
   ),
   ScheduleEvent(
     id: 'mobile-satyam',
-    title: 'Build with AI - Mobile',
+    title: 'From Feature Flags to Decisions: A/B Testing',
     startMinute: 15 * 60 + 30,
     endMinute: 16 * 60 + 15,
     kind: ScheduleEventKind.session,
@@ -180,7 +180,7 @@ const devfestSchedule = <ScheduleEvent>[
   ),
   ScheduleEvent(
     id: 'workshop-asmita',
-    title: 'Build with AI - Workshop',
+    title: 'Beyond kubectl: AI-Powered Platform Engineering on GKE',
     startMinute: 16 * 60,
     endMinute: 17 * 60 + 30,
     kind: ScheduleEventKind.workshop,
@@ -190,7 +190,7 @@ const devfestSchedule = <ScheduleEvent>[
   ),
   ScheduleEvent(
     id: 'web-panel',
-    title: 'Build with AI - Web / Cloud',
+    title: 'Panel Discussion',
     startMinute: 16 * 60 + 30,
     endMinute: 17 * 60 + 15,
     kind: ScheduleEventKind.session,
@@ -202,7 +202,7 @@ const devfestSchedule = <ScheduleEvent>[
   ),
   ScheduleEvent(
     id: 'mobile-panel',
-    title: 'Build with AI - Mobile',
+    title: 'Panel Discussion',
     startMinute: 16 * 60 + 30,
     endMinute: 17 * 60 + 15,
     kind: ScheduleEventKind.session,
@@ -214,7 +214,7 @@ const devfestSchedule = <ScheduleEvent>[
   ),
   ScheduleEvent(
     id: 'startup-panel',
-    title: 'Build with AI - Non-Tech / Startup',
+    title: 'Panel Discussion',
     startMinute: 16 * 60 + 30,
     endMinute: 17 * 60 + 15,
     kind: ScheduleEventKind.session,
